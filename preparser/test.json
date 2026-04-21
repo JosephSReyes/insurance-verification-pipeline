@@ -1,0 +1,13 @@
+{
+  "name": "John Doe",
+  "age": 30,
+  "address": {
+    "street": "123 Main St",
+    "city": "Boston"
+  },
+  "hobbies": [
+    "reading",
+    "gaming",
+    "coding"
+  ]
+}

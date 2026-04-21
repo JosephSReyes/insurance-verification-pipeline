@@ -1,0 +1,24 @@
+# Embedder Configuration
+
+ollama:
+  base_url: "http://localhost:11434"
+  model: "embeddinggemma"
+  #model: "nomic-embed-text:latest"
+  timeout: 60
+
+database:
+  host: "localhost"
+  port: 5433
+  database: "insurance_verification"
+  user: "postgres"
+  password: "your-postgres-password"  # set to match POSTGRES_PASSWORD in your docker-compose
+
+  # Vector table configuration
+  table_name: "chunk_embeddings"
+  vector_dimensions: 768  # nomic-embed-text produces 768-dimensional vectors
+
+# Embedding options
+embedding:
+  batch_size: 10  # Number of chunks to embed at once
+  max_retries: 3
+  retry_delay: 2  # seconds

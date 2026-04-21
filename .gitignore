@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Pipeline data (patient folders — never commit PHI)
+data/
+outputs/
+outputs_test/
+*_normalized.jsonl
+extracted.jsonl
+simplified.txt
+chunks.jsonl
+*.pdf
+*.html
+*.png
+*.jpg
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Logs
+*.log
+logs/
+
+# Claude Code
+.claude/
